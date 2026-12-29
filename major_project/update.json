@@ -1,16 +1,16 @@
 {
-  "version_code": 6,
-  "version_name": "1.0.5",
+  "version_code": 7,
+  "version_name": "1.0.6",
   "min_supported_version_code": 1,
   "force_update": false,
-  "title": "Smart Campus Audit v1.0.5",
+  "title": "Smart Campus Audit v1.0.6",
   "changelog": [
-    "Added Credits & Contributors card with P. Satyakiran (psatyakiran.in)",
-    "Added Project Guide credit for Mrs. M. Sravani",
-    "Listed contributors Makam Akshaya, Mudunuru Nandini Varma, and Terlapu Kavya",
-    "Includes splash update check, in-app APK downloader, animations, and new logo"
+    "Redesigned app UI with custom vector icons and Material 3 bottom-nav pill",
+    "Added navy dashboard hero card, tabular KPI counters, and unread alert badge",
+    "Added checklist completion progress bars and semantic status pills",
+    "Updated Profile avatar, structured Extract cards, and refined Credits card"
   ],
-  "download_url": "https://raw.githubusercontent.com/satyakiran29/update_system/main/major_apk_files/smart-campus-audit-v1.0.5.apk",
+  "download_url": "https://raw.githubusercontent.com/satyakiran29/update_system/main/major_apk_files/smart-campus-audit-v1.0.6.apk",
   "released_at": "2026-12-30",
-  "sha256": "2243ed343d35293c835295f778cd56cbd1117178b2d36955c5ffae4f34a286d9"
+  "sha256": "c5368bb8646744d32d736ff0a579a3e8b70a80fff35047b5d8ea904f1f419f20"
 }
