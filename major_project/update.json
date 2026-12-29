@@ -1,16 +1,16 @@
 {
-  "version_code": 4,
-  "version_name": "1.0.3",
+  "version_code": 5,
+  "version_name": "1.0.4",
   "min_supported_version_code": 1,
   "force_update": false,
-  "title": "Smart Campus Audit v1.0.3",
+  "title": "Smart Campus Audit v1.0.4",
   "changelog": [
-    "Added automatic update checking during app launch on the splash screen",
-    "Added smooth transition into Login or Dashboard after skipping optional updates",
-    "Resumed pending APK installs automatically after granting install permission",
-    "Includes in-app APK downloader with SHA-256 verification and new logo"
+    "Added smooth entrance, transition, and press animations across the app",
+    "Added animated KPI counters and staggered card list loading",
+    "Added slide transitions for Event Checklist and fade transitions between tabs",
+    "Includes splash update checking, in-app APK downloader, and new logo"
   ],
-  "download_url": "https://raw.githubusercontent.com/satyakiran29/update_system/main/major_apk_files/smart-campus-audit-v1.0.3.apk",
+  "download_url": "https://raw.githubusercontent.com/satyakiran29/update_system/main/major_apk_files/smart-campus-audit-v1.0.4.apk",
   "released_at": "2026-12-30",
-  "sha256": "177b7004ba3c1fcb797432249bb1433e91f5ac8ccb6fd53f3df9b225a59e3c64"
+  "sha256": "1350b524f60a37e3d12acd9a076b6d2cd412b57a8a21b305393f2850cd8e7553"
 }
