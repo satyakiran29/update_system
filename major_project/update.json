@@ -1,16 +1,16 @@
 {
-  "version_code": 5,
-  "version_name": "1.0.4",
+  "version_code": 6,
+  "version_name": "1.0.5",
   "min_supported_version_code": 1,
   "force_update": false,
-  "title": "Smart Campus Audit v1.0.4",
+  "title": "Smart Campus Audit v1.0.5",
   "changelog": [
-    "Added smooth entrance, transition, and press animations across the app",
-    "Added animated KPI counters and staggered card list loading",
-    "Added slide transitions for Event Checklist and fade transitions between tabs",
-    "Includes splash update checking, in-app APK downloader, and new logo"
+    "Added Credits & Contributors card with P. Satyakiran (psatyakiran.in)",
+    "Added Project Guide credit for Mrs. M. Sravani",
+    "Listed contributors Makam Akshaya, Mudunuru Nandini Varma, and Terlapu Kavya",
+    "Includes splash update check, in-app APK downloader, animations, and new logo"
   ],
-  "download_url": "https://raw.githubusercontent.com/satyakiran29/update_system/main/major_apk_files/smart-campus-audit-v1.0.4.apk",
+  "download_url": "https://raw.githubusercontent.com/satyakiran29/update_system/main/major_apk_files/smart-campus-audit-v1.0.5.apk",
   "released_at": "2026-12-30",
-  "sha256": "1350b524f60a37e3d12acd9a076b6d2cd412b57a8a21b305393f2850cd8e7553"
+  "sha256": "cc3c26570dee512e7dc50552885a9bfe514b4883f8311b67cfcd7e366d4630c0"
 }
