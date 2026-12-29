@@ -5,11 +5,12 @@
   "force_update": false,
   "title": "Smart Campus Audit v1.0.0",
   "changelog": [
-    "Connected default API endpoint to Render backend",
+    "Connected directly to the live Render backend API",
+    "Removed user-facing API server URL settings",
     "Fixed Android 15 edge-to-edge insets, light theme contrast, and top-level navigation",
     "Added JSON-based in-app update checker"
   ],
-  "download_url": "https://github.com/satyakiran29/Smart_Campus_Audit/releases/latest/download/app-debug.apk",
+  "download_url": "https://raw.githubusercontent.com/satyakiran29/update_system/main/major_apk_files/smart-campus-audit-v1.0.0.apk",
   "released_at": "2026-12-29",
-  "sha256": ""
+  "sha256": "3b51977729e9f14832702989a7f30b9f9b43b4e34914256b8b1e71241cdb86ba"
 }
