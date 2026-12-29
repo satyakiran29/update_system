@@ -1,16 +1,16 @@
 {
-  "version_code": 2,
-  "version_name": "1.0.1",
+  "version_code": 3,
+  "version_name": "1.0.2",
   "min_supported_version_code": 1,
   "force_update": false,
-  "title": "Smart Campus Audit v1.0.1",
+  "title": "Smart Campus Audit v1.0.2",
   "changelog": [
-    "Locked API endpoint directly to the live Render backend",
-    "Removed user-facing API server URL settings",
-    "Fixed Android 15 edge-to-edge insets, light theme contrast, and top-level navigation",
-    "Added JSON-based in-app update checker"
+    "Added in-app APK downloader with live progress bar and cancel/retry",
+    "Added SHA-256 checksum and package integrity verification before install",
+    "Added Android 8+ install permission flow and automatic installer resume",
+    "Added new Smart Campus Audit logo and adaptive launcher icons"
   ],
-  "download_url": "https://raw.githubusercontent.com/satyakiran29/update_system/main/major_apk_files/smart-campus-audit-v1.0.1.apk",
-  "released_at": "2026-12-29",
-  "sha256": "f79c6e639dbca3f038895eb1d2214fb7e5cc2144bb400e6cb8c731d4fbb2add2"
+  "download_url": "https://raw.githubusercontent.com/satyakiran29/update_system/main/major_apk_files/smart-campus-audit-v1.0.2.apk",
+  "released_at": "2026-12-30",
+  "sha256": "9413b73a35926bbba7b1d4135e868261c4431d371b0dd53167c9d6d491f0f257"
 }
